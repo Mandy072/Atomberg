@@ -1,0 +1,16 @@
+pandas
+numpy
+tqdm
+requests
+python-dotenv
+google-api-python-client
+google-auth
+google-auth-oauthlib
+langdetect
+regex
+scikit-learn
+transformers
+torch
+spacy
+rapidfuzz
+sqlalchemy
